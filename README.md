@@ -4,7 +4,6 @@ Heist Planner is a game in which an AI thief must reach an artifact and escape p
 
 AI-211 course project, Fall 2026, AI track. Group: Aniq Ahmad (2025139), Abdul Rehman (2025022), Mian Abdul Rehman (2025401), GIK Institute.
 
-**Report:** [`report.pdf`](report.pdf) (IEEE double-column; the editable Word version is [`docs/report.docx`](docs/report.docx)).
 
 ![Plan screen](docs/screenshot_compare.png)
 
